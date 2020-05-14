@@ -17,3 +17,6 @@ It is acceptable for someone to just do #1, the rest can be done by someone else
 
 Sadly, we should address abuse.  like people submitting junk pictures.  
 
+This might be a place to start:
+https://github.com/simonw/owlsnearme   A website that tells you where your nearest owls are!
+
