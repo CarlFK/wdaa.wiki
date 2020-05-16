@@ -2,6 +2,8 @@ I want to catalogue health care facilities, or any place that might need PPE.
 
 There are lots of databases, which is a good start, but the data is dynamic and we need help filling in the gaps. 
 
+Many people who need the PPE don't know to who/how to ask for it.
+
 As new places are identified, someone can find a phone number and call them.  
 
 1. User submits a geocoded picture of a building, ideally its name and address in frame.
@@ -13,10 +15,10 @@ As new places are identified, someone can find a phone number and call them.
 1. Magically new information is dispatched to outreach department who contacts newly discovered locations.
 1. User submits a geocoded picture PPE in action - pictures of people using the PPE confirms they have been contacted, and makes everyone involved smile.
 
-It is acceptable for someone to just do #1, the rest can be done by someone else later.  Lets hope it is easy enough to blacklist.
+It is acceptable for someone to just do #1, the rest can be done by someone else later. 
 
-Sadly, we should address abuse.  like people submitting junk pictures.  
+Sadly, we should address abuse.  like people submitting junk pictures.   Lets hope it is easy enough to blacklist.
 
-This might be a place to start:
+Similar projects:
 https://github.com/simonw/owlsnearme   A website that tells you where your nearest owls are!
-
+https://redaktor.me 
