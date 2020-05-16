@@ -22,3 +22,8 @@ Sadly, we should address abuse.  like people submitting junk pictures.   Lets ho
 Similar projects:
 https://github.com/simonw/owlsnearme   A website that tells you where your nearest owls are!
 https://redaktor.me 
+
+
+The Wildlife reference is homage to a site written a long time ago:  
+"...youth hostel prices to stay in a fricken fortress"   and the birth of Wildlife Near You dot com.
+https://youtu.be/wqii_iX0RTs?t=1593
